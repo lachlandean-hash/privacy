@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Home Assistant Calendar Dashboard</title>
+<style>
+  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         max-width: 46rem; margin: 3rem auto; padding: 0 1.25rem; color: #1a1a1a; background: #fff; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .updated { color: #666; font-size: .9rem; margin-top: 0; }
+  code { background: #f3f3f3; padding: .1rem .3rem; border-radius: 3px; }
+  a { color: #0b62c4; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #141414; color: #e6e6e6; }
+    code { background: #262626; }
+    a { color: #6cb6ff; }
+    .updated { color: #999; }
+  }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Home Assistant Calendar Dashboard</h1>
+<p class="updated">Last updated: 8 December 2026</p>
+
+<h2>What this application is</h2>
+<p>A private, self-hosted Home Assistant integration used by a single household to display
+calendar events on dashboards inside the home. It is not offered to the public and has no
+other users.</p>
+
+<h2>What data is accessed</h2>
+<p>With the calendar scope, the application reads event data from the Google Calendar accounts
+explicitly authorised by the account owner:</p>
+<ul>
+  <li>event title, start/end time, location and description</li>
+  <li>calendar name</li>
+</ul>
+<p>It does not read email, contacts, files or any other Google data, and it requests no scope
+beyond calendar read access.</p>
+
+<h2>How the data is used</h2>
+<p>Event data is used only to render the household's own calendar views and time-based
+reminders on Home Assistant dashboards and mobile notifications inside the home.</p>
+
+<h2>Where the data is stored</h2>
+<p>Calendar data is held in memory and in a local database on hardware controlled by the
+account owner (a Home Assistant instance on the home network). OAuth tokens are stored on that
+same local instance, protected by Home Assistant's authentication system. No calendar data is
+sent to any third party, and nothing is uploaded to the developer of this application or to
+Google beyond the normal Calendar API requests.</p>
+
+<h2>Sharing</h2>
+<p>No data is sold, shared, transferred or disclosed to any third party. There is no
+advertising, analytics or tracking of any kind.</p>
+
+<h2>Retention and deletion</h2>
+<p>Data is retained only while the integration is connected. Disconnecting the "Google"
+integration in Home Assistant, or revoking access at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>,
+stops all access; cached event data can be removed by deleting the Home Assistant database.</p>
+
+<h2>Security</h2>
+<p>Access requires the Home Assistant instance's authentication. The instance is not exposed to
+the public internet.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:lachlan.dean@gmail.com">lachlan.dean@gmail.com</a></p>
+
+<h2>Changes</h2>
+<p>Any changes to this policy will be published at this URL.</p>
+</body>
+</html>
